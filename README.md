@@ -1,17 +1,25 @@
 # Android Gesture Control App
 
 ## Overview
-An Android application developed in Android Studio that captures and processes user gestures for interaction and data collection purposes.
+Android application developed in Android Studio that records and manages smart-home gesture commands through gesture-based video interactions.
 
 ## Technologies
-- Kotlin
+- Java
 - Android Studio
-- Git
+- Android SDK
+- XML
+- Gradle
 
 ## Features
-- Gesture recording
-- User interaction handling
-- Data management
+- Record gesture-based commands
+- Manage smart-home control gestures
+- Support lighting control gestures
+- Support fan control gestures
+- Support thermostat control gestures
+- Android-based user interface
+
+## Project Purpose
+This project was developed as part of graduate-level Computer Science coursework and demonstrates Android application development, gesture-based interaction workflows, and mobile software engineering principles.
 
 ## Status
-Completed. Documentation and screenshots will be added soon.
+Completed.
