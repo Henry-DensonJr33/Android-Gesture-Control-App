@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartHome</string>
+    <string name="select_a_gesture">Select a gesture</string>
+    <string name="practice">PRACTICE</string>
+    <string name="video_button">Video</string>
+    <string name="request_permission">Request Permission</string>
+    <string name="upload">Upload</string>
+</resources>
