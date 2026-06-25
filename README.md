@@ -3,6 +3,12 @@
 ## Overview
 Android application developed in Android Studio that records and manages smart-home gesture commands through gesture-based video interactions.
 
+## Live Demonstration
+
+Watch the application in action:
+
+**Vimeo Demo:** https://vimeo.com/1009501815?share=copy#t=0
+
 ## Technologies
 - Java
 - Android Studio
